@@ -1,1 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфоліо — Мій Світ</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Times New Roman;
+            background-color: #ffecb3;
+            color: #111111;
+            margin: 0;
+            padding: 5px;
+            display: flex;
+            flex-direction: column;
+        }
+        .header, .main, .footer {
+            border: 1px solid #7a5230;
+            border-radius: 13px;
+            background-color: #f9cfa0;
+            margin: 0;
+        }
+        .header {
+            position: sticky;
+            top: 10px;
+            padding: 15px;
+            text-align: center;
+            font-size: 42px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            width: 100%;
+        }
+        .main {
+            padding: 25px 40px 45px 40px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+            width: 50%;
+        }
+        table {
+            width: 60%;
+            border-collapse: collapse;
+        }
 
+        .box {
+            width: 240px;
+            height: 290px;
+            background-color: #8c4824;
+            border-radius: 12px;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            margin: 0;
+        }
+        .box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .info {
+            background-color: #bc8256;
+            border-radius: 13px;
+            padding: 30px 35px;
+            min-height: 290px;
+            text-align: left;
+            font-size: 20px;
+        }
+        .footer {
+            padding: 18px;
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 0;
+            width: 100%;
+        }
+        td {
+            vertical-align: top;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">МІЙ СВІТ</div>
+
+    <div class="main">
+        <div class="box"><img src="assets/hobby.jpg" alt="МІСЦЕ ДЛЯ ФОТО"></div>
+        <p>Мої хобі</p>
+        <p>плплоатвт</p>
+    </div>
+    <div class="main">
+         <div class="box"><img src="assets/book.jpg" alt="МІСЦЕ ДЛЯ ФОТО"></div></div>
+    <div class="main">
+    </div>
+    <div class="main">
+        <table>
+            <tr>
+                <td width="30%" align="center">
+                    <div class="box">
+                        <img src="assets/achievement.jpg" alt="МІСЦЕ ДЛЯ ФОТО">
+                    </div>
+                </td>
+                <td width="70%">
+                    <div class="info">
+                        
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="footer">KyrychenkoArtem&#169;2026</div>
+
+</body>
+</html>
