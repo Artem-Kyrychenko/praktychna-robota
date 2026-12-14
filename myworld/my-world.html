@@ -8,44 +8,50 @@
             box-sizing: border-box;
         }
         body {
-            font-family: Times New Roman;
+            font-family: "Times New Roman", serif;
             background-color: #ffecb3;
             color: #111111;
             margin: 0;
-            padding: 5px;
+            padding: 15px;
             display: flex;
             flex-direction: column;
+            gap: 15px;
         }
-        .header, .main, .footer {
-            border: 1px solid #7a5230;
-            border-radius: 13px;
+        .header, .card, .footer {
+            border: 2px solid #7a5230;
+            border-radius: 15px;
             background-color: #f9cfa0;
-            margin: 0;
         }
         .header {
             position: sticky;
             top: 10px;
+            z-index: 10;
             padding: 15px;
             text-align: center;
             font-size: 42px;
             font-weight: bold;
-            letter-spacing: 1px;
+            letter-spacing: 2px;
             width: 100%;
         }
-        .main {
-            padding: 25px 40px 45px 40px;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            width: 50%;
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            width: 100%;
         }
-        table {
-            width: 60%;
-            border-collapse: collapse;
+
+        .card {
+            padding: 25px;
+            display: flex;
+            gap: 25px;
+            align-items: stretch;
+            min-height: 320px;
         }
 
         .box {
-            width: 240px;
-            height: 290px;
+            width: 210px;
+            min-width: 210px;
             background-color: #8c4824;
             border-radius: 12px;
             color: #ffffff;
@@ -53,7 +59,7 @@
             align-items: center;
             justify-content: center;
             overflow: hidden;
-            margin: 0;
+            text-align: center;
         }
         .box img {
             width: 100%;
@@ -61,23 +67,52 @@
             object-fit: cover;
         }
 
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content h2 {
+            margin: 0 0 15px 0;
+            text-align: center;
+            font-size: 28px;
+            text-transform: uppercase;
+        }
+
+        /* Заголовок для картки без фото ("Риси характеру") */
+        .card-no-photo {
+            flex-direction: column;
+        }
+        .card-no-photo h2 {
+            text-align: center;
+            margin: 0 0 15px 0;
+            font-size: 28px;
+        }
+
         .info {
             background-color: #bc8256;
             border-radius: 13px;
-            padding: 30px 35px;
-            min-height: 290px;
-            text-align: left;
+            padding: 20px 25px;
+            flex: 1;
             font-size: 20px;
+            line-height: 1.5;
         }
+
+        ul, ol {
+            margin: 0;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+
         .footer {
             padding: 18px;
             text-align: center;
-            font-size: 16px;
-            margin-bottom: 0;
+            font-size: 18px;
+            font-weight: bold;
             width: 100%;
-        }
-        td {
-            vertical-align: top;
         }
     </style>
 </head>
@@ -85,33 +120,61 @@
 
     <div class="header">МІЙ СВІТ</div>
 
-    <div class="main">
-        <div class="box"><img src="assets/hobby.jpg" alt="МІСЦЕ ДЛЯ ФОТО"></div>
-        <p>Мої хобі</p>
-        <p>плплоатвт</p>
-    </div>
-    <div class="main">
-         <div class="box"><img src="assets/book.jpg" alt="МІСЦЕ ДЛЯ ФОТО"></div></div>
-    <div class="main">
-    </div>
-    <div class="main">
-        <table>
-            <tr>
-                <td width="30%" align="center">
-                    <div class="box">
-                        <img src="assets/achievement.jpg" alt="МІСЦЕ ДЛЯ ФОТО">
-                    </div>
-                </td>
-                <td width="70%">
-                    <div class="info">
-                        
-                    </div>
-                </td>
-            </tr>
-        </table>
+    <div class="grid-container">
+        <div class="card">
+            <div class="box">
+                <img src="assets/hobby.jpg" alt="ФОТО">
+            </div>
+            <div class="content">
+                <h2>ХОБІ</h2>
+                <div class="info">
+                    <p style="margin-top: 0;">Мені подобається писати твори та книги. Подобається програмувати. Також одне з моїх хобі це нумізматика.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="box">
+                <img src="assets/book.jpg" alt="ФОТО">
+            </div>
+            <div class="content">
+                <h2>КНИГА</h2>
+                <div class="info">
+                    <p style="margin-top: 0;">Моя улюблена книга "Відьмак" Анджея Сапковського. Мені вона сподобалася цікавим сюжетом та переосмисленням класичних казок та історій в першій книзі. Крім того мені загалом подобається dark фентезі.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-no-photo">
+            <h2>Риси характеру</h2>
+            <div class="info">
+                <ul>
+                    <li>Цілеспрямованість</li>
+                    <li>Відповідальність</li>
+                    <li>Доброта</li>
+                    <li>Толерантність</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="box">
+                <img src="assets/achievement.jpg" alt="ФОТО">
+            </div>
+            <div class="content">
+                <h2>Досягнення</h2>
+                <div class="info">
+                    <ol>
+                        <li>Друге місце міського етапу конкурсу Шевченка серед дев'ятих класів</li>
+                        <li>Друге місце міського етапу конкурсу Шевченка серед одинадцятикласників</li>
+                        <li>Написав кілька творів для конкурсу імені Івана Франка.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <div class="footer">KyrychenkoArtem&#169;2026</div>
+    <div class="footer">2026 &copy; Кириченко Артем</div>
 
 </body>
 </html>
