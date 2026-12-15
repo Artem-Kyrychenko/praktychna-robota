@@ -99,7 +99,6 @@
             display: block;
         }
 
-        /* Чотири окремі блоки один під одним */
         .blocks-list {
             display: flex;
             flex-direction: column;
@@ -111,17 +110,27 @@
             padding: 25px;
             display: flex;
             gap: 25px;
-            align-items: center;
+            align-items: stretch;
             width: 100%;
         }
 
         .content {
             flex: 1;
             min-width: 0;
+            align-self: stretch;
             display: flex;
             flex-direction: column;
         }
 
+        .info {
+            background-color: #bc8256;
+            border-radius: 13px;
+            padding: 20px 25px;
+            flex: 1;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+        
         .box {
             width: 250px;
             min-width: 250px;
@@ -155,14 +164,6 @@
             text-align: center;
             margin: 0 0 15px 0;
             font-size: 28px;
-        }
-
-        .info {
-            background-color: #bc8256;
-            border-radius: 13px;
-            padding: 20px 25px;
-            font-size: 20px;
-            line-height: 1.5;
         }
 
         ul, ol {
