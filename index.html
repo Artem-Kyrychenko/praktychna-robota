@@ -26,11 +26,77 @@
         .header {
             position: sticky;
             top: 10px;
-            padding: 15px;
-            text-align: center;
-            font-size: 42px;
+            z-index: 100;
+            padding: 15px 25px;
+            display: grid;
+            grid-template-columns: 42px 1fr 42px;
+            align-items: center;
+            font-size: 36px;
             font-weight: bold;
             letter-spacing: 1px;
+        }
+        .header-title {
+            text-align: center;
+        }
+        .header-spacer {
+            width: 42px;
+            height: 42px;
+        }
+        .menu {
+            position: relative;
+            font-size: 18px;
+            font-weight: normal;
+            letter-spacing: normal;
+        }
+        .menu-bars {
+            width: 42px;
+            height: 42px;
+            background-color: #bc8256;
+            border: 1px solid #7a5230;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+        .menu-bars span {
+            width: 3px;
+            height: 18px;
+            background-color: #111111;
+            border-radius: 2px;
+        }
+        .menu-bars:hover {
+            background-color: #8c4824;
+        }
+        .menu-bars:hover span {
+            background-color: #ffffff;
+        }
+        .menu-list {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 100%;
+            margin-top: 4px;
+            background-color: #f9cfa0;
+            border: 1px solid #7a5230;
+            border-radius: 8px;
+            min-width: 180px;
+            overflow: hidden;
+        }
+        .menu-list a {
+            display: block;
+            padding: 10px 14px;
+            color: #111111;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .menu-list a:hover {
+            background-color: #8c4824;
+            color: #ffffff;
+        }
+        .menu:hover .menu-list {
+            display: block;
         }
         .main {
             padding: 25px 40px 45px 40px;
@@ -47,7 +113,6 @@
             width: 100%;
             border-collapse: collapse;
         }
-
         .box {
             width: 240px;
             height: 290px;
@@ -65,7 +130,6 @@
             height: 100%;
             object-fit: cover;
         }
-
         .info {
             background-color: #bc8256;
             border-radius: 13px;
@@ -87,11 +151,26 @@
 </head>
 <body>
 
-    <div class="header">ПОРТФОЛІО</div>
+    <div class="header">
+        <nav class="menu">
+            <div class="menu-bars">
+                <span>Головна</span>
+                <span>Мій Світ</span>
+            </div>
+            <div class="menu-list">
+                <a href="index.html">Головна</a>
+                <a href="my-world.html">Мій Світ</a>
+            </div>
+        </nav>
+
+        <span class="header-title">ПОРТФОЛІО</span>
+
+        <div class="header-spacer" aria-hidden="true"></div>
+    </div>
 
     <div class="main">
         <p class="credo">Моє кредо — "Через терни до зірок"</p>
-        
+
         <table>
             <tr>
                 <td width="30%" align="center">
@@ -103,7 +182,7 @@
                     <div class="info">
                         <p><b>Ім'я та прізвище:</b> Кириченко Артем</p>
                         <p><b>Дата народження:</b> 16.01.2010</p>
-                        <p><b>Місце навчання:</b> Ніжинський ліцей Ніжинської міслької ради при НДУ ім. М. Гоголя</p>
+                        <p><b>Місце навчання:</b> Ніжинський ліцей Ніжинської міської ради при НДУ ім. М. Гоголя</p>
                         <p><b>Сфери інтересів:</b> Програмування і письменництво</p>
                     </div>
                 </td>
