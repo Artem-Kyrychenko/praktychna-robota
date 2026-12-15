@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфоліо — Мій Світ</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #ffecb3;
+            color: #111111;
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .header, .card, .footer {
+            border: 2px solid #7a5230;
+            border-radius: 15px;
+            background-color: #f9cfa0;
+        }
+        .header {
+            position: sticky;
+            top: 10px;
+            z-index: 10;
+            padding: 15px;
+            text-align: center;
+            font-size: 42px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            width: 100%;
+        }
+
+        .grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+}
+
+.card {
+    padding: 25px;
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+    min-height: 320px;
+    min-width: 0;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+        .box {
+            width: 210px;
+            min-width: 210px;
+            background-color: #8c4824;
+            border-radius: 12px;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            text-align: center;
+        }
+        .box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .content h2 {
+            margin: 0 0 15px 0;
+            text-align: center;
+            font-size: 28px;
+            text-transform: uppercase;
+        }
+
+        .card-no-photo {
+            flex-direction: column;
+        }
+        .card-no-photo h2 {
+            text-align: center;
+            margin: 0 0 15px 0;
+            font-size: 28px;
+        }
+
+        .info {
+            background-color: #bc8256;
+            border-radius: 13px;
+            padding: 20px 25px;
+            flex: 1;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+
+        ul, ol {
+            margin: 0;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            padding: 18px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">МІЙ СВІТ</div>
+
+    <div class="grid-container">
+        <div class="card">
+            <div class="box">
+                <img src="assets/IMG_70f8132e-6398-4635-974c-acbc3b383c2b.jpg" alt="ФОТО">
+            </div>
+            <div class="content">
+                <h2>ХОБІ</h2>
+                <div class="info">
+                    <p style="margin-top: 0;">Мені подобається писати твори та книги. Подобається програмувати. Також одне з моїх хобі це нумізматика.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="box">
+                <img src="assets/IMG_f2c8f101-12d8-45c3-8b4f-7e2b9836c08a.jpg" alt="ФОТО">
+            </div>
+            <div class="content">
+                <h2>КНИГА</h2>
+                <div class="info">
+                    <p style="margin-top: 0;">Моя улюблена книга "Відьмак" Анджея Сапковського. Мені вона сподобалася цікавим сюжетом та переосмисленням класичних казок та історій в першій книзі. Крім того мені загалом подобається dark фентезі.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-no-photo">
+            <h2>Риси характеру</h2>
+            <div class="info">
+                <ul>
+                    <li>Цілеспрямованість</li>
+                    <li>Відповідальність</li>
+                    <li>Доброта</li>
+                    <li>Толерантність</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="box">
+                <img src="assets/IMG_20250608_170944.jpg" alt="ФОТО" width="100%">
+            </div>
+            <div class="content">
+                <h2>Досягнення</h2>
+                <div class="info">
+                    <ol>
+                        <li>Друге місце міського етапу конкурсу Шевченка серед дев'ятих класів</li>
+                        <li>Друге місце міського етапу конкурсу Шевченка серед одинадцятикласників</li>
+                        <li>Написав кілька творів для конкурсу імені Івана Франка.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">2026 &copy; Кириченко Артем</div>
+
+</body>
+</html>
