@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфоліо — Контакти</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #ffecb3;
+            color: #111111;
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .header, .card, .footer {
+            border: 2px solid #7a5230;
+            border-radius: 15px;
+            background-color: #f9cfa0;
+        }
+        .header {
+            position: sticky;
+            top: 10px;
+            z-index: 10;
+            padding: 15px 25px;
+            display: grid;
+            grid-template-columns: 42px 1fr 42px;
+            align-items: center;
+            font-size: 42px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            width: 100%;
+        }
+        .header-title {
+            text-align: center;
+        }
+        .header-spacer {
+            width: 42px;
+            height: 42px;
+        }
+        .menu {
+            position: relative;
+            font-size: 18px;
+            font-weight: normal;
+            letter-spacing: normal;
+        }
+        .menu-bars {
+            width: 42px;
+            height: 42px;
+            background-color: #bc8256;
+            border: 1px solid #7a5230;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+        .menu-bars span {
+            width: 3px;
+            height: 18px;
+            background-color: #111111;
+            border-radius: 2px;
+        }
+        .menu-bars:hover {
+            background-color: #8c4824;
+        }
+        .menu-bars:hover span {
+            background-color: #ffffff;
+        }
+        .menu-list {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 100%;
+            margin-top: 4px;
+            background-color: #f9cfa0;
+            border: 1px solid #7a5230;
+            border-radius: 8px;
+            min-width: 180px;
+            overflow: hidden;
+        }
+        .menu-list a {
+            display: block;
+            padding: 10px 14px;
+            color: #111111;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .menu-list a:hover {
+            background-color: #8c4824;
+            color: #ffffff;
+        }
+        .menu:hover .menu-list {
+            display: block;
+        }
+
+        .blocks-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+        }
+        .card {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+        .card h2 {
+            margin: 0 0 15px 0;
+            text-align: center;
+            font-size: 28px;
+            text-transform: uppercase;
+        }
+        .info {
+            background-color: #bc8256;
+            border-radius: 13px;
+            padding: 20px 25px;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+        .info p {
+            margin: 0 0 12px 0;
+        }
+        .info p:last-child {
+            margin-bottom: 0;
+        }
+        .info a {
+            color: #111111;
+            font-weight: bold;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .contact-form label {
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #7a5230;
+            border-radius: 8px;
+            background-color: #ffecb3;
+            color: #111111;
+            font-family: inherit;
+            font-size: 18px;
+        }
+        .contact-form textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+        .contact-form button {
+            align-self: flex-start;
+            padding: 10px 22px;
+            background-color: #8c4824;
+            color: #ffffff;
+            border: 1px solid #7a5230;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        .contact-form button:hover {
+            background-color: #5e2e15;
+        }
+
+        .footer {
+            padding: 18px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <nav class="menu">
+            <div class="menu-bars">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-list">
+                <a href="index.html">Головна</a>
+                <a href="my-world.html">Мій Світ</a>
+                <a href="contacts.html">Контакти</a>
+            </div>
+        </nav>
+
+        <span class="header-title">КОНТАКТИ</span>
+
+        <div class="header-spacer" aria-hidden="true"></div>
+    </div>
+
+    <div class="blocks-list">
+        <div class="card">
+            <h2>Як зі мною зв'язатися</h2>
+            <div class="info">
+                <p><b>Електронна пошта:</b> <a href="mailto: artemkyrychenko1601@gmail.com">artemkyrychenko1601@gmail.com</a></p>
+                <p><b>Telegram:</b> @artem_3697</p>
+                <p><b>GitHub: </b> <a href="https://github.com/Artem-Kyrychenko" target="_blank">github.com/Artem-Kyrychenko</a></p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Написати повідомлення</h2>
+            <div class="info">
+                <form class="contact-form" action="mailto: artemkyrychenko1601@gmail.com" method="post" enctype="text/plain">
+    <div>
+        <label for="name">Ваше ім'я</label>
+        <input id="name" name="Ім'я" type="text" placeholder="Введіть ім'я">
+    </div>
+    <div>
+        <label for="email">Ваш email або контакт</label>
+        <input id="email" name="Email" type="email" placeholder="name@email.com">
+    </div>
+    <div>
+        <label for="message">Повідомлення</label>
+        <textarea id="message" name="Повідомлення" placeholder="Напишіть ваше повідомлення..."></textarea>
+    </div>
+    <button type="submit">Надіслати</button>
+</form>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">2026 &copy; Artem Kyrychenko</div>
+
+</body>
+</html>
