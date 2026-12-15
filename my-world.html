@@ -26,54 +26,118 @@
             position: sticky;
             top: 10px;
             z-index: 10;
-            padding: 15px;
-            text-align: center;
+            padding: 15px 25px;
+            display: grid;
+            grid-template-columns: 42px 1fr 42px;
+            align-items: center;
             font-size: 42px;
             font-weight: bold;
             letter-spacing: 2px;
             width: 100%;
         }
+        .header-title {
+            text-align: center;
+        }
+        .header-spacer {
+            width: 42px;
+            height: 42px;
+        }
+        .menu {
+            position: relative;
+            font-size: 18px;
+            font-weight: normal;
+            letter-spacing: normal;
+        }
+        .menu-bars {
+            width: 42px;
+            height: 42px;
+            background-color: #bc8256;
+            border: 1px solid #7a5230;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+        .menu-bars span {
+            width: 3px;
+            height: 18px;
+            background-color: #111111;
+            border-radius: 2px;
+        }
+        .menu-bars:hover {
+            background-color: #8c4824;
+        }
+        .menu-bars:hover span {
+            background-color: #ffffff;
+        }
+        .menu-list {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 100%;
+            margin-top: 4px;
+            background-color: #f9cfa0;
+            border: 1px solid #7a5230;
+            border-radius: 8px;
+            min-width: 180px;
+            overflow: hidden;
+        }
+        .menu-list a {
+            display: block;
+            padding: 10px 14px;
+            color: #111111;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .menu-list a:hover {
+            background-color: #8c4824;
+            color: #ffffff;
+        }
+        .menu:hover .menu-list {
+            display: block;
+        }
 
-        .grid-container {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
-    width: 100%;
-}
+        /* Чотири окремі блоки один під одним */
+        .blocks-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+        }
 
-.card {
-    padding: 25px;
-    display: flex;
-    gap: 25px;
-    align-items: stretch;
-    min-height: 320px;
-    min-width: 0;
-}
+        .card {
+            padding: 25px;
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            width: 100%;
+        }
 
-.content {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-}
-
+        .content {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+        }
 
         .box {
-            width: 210px;
-            min-width: 210px;
+            width: 250px;
+            min-width: 250px;
             background-color: #8c4824;
             border-radius: 12px;
             color: #ffffff;
+            padding: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
-            overflow: hidden;
-            text-align: center;
         }
         .box img {
             width: 100%;
-            height: 100%;
-            object-fit: cover;
+            height: auto;
+            border-radius: 8px;
+            display: block;
         }
 
         .content h2 {
@@ -85,6 +149,7 @@
 
         .card-no-photo {
             flex-direction: column;
+            align-items: stretch;
         }
         .card-no-photo h2 {
             text-align: center;
@@ -96,7 +161,6 @@
             background-color: #bc8256;
             border-radius: 13px;
             padding: 20px 25px;
-            flex: 1;
             font-size: 20px;
             line-height: 1.5;
         }
@@ -120,9 +184,26 @@
 </head>
 <body>
 
-    <div class="header">МІЙ СВІТ</div>
+    <div class="header">
+        <nav class="menu">
+            <div class="menu-bars">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-list">
+                <a href="index.html">Головна</a>
+                <a href="my-world.html">Мій Світ</a>
+                <a href="contacts.html">Контакти</a>
+            </div>
+        </nav>
 
-    <div class="grid-container">
+        <span class="header-title">МІЙ СВІТ</span>
+
+        <div class="header-spacer" aria-hidden="true"></div>
+    </div>
+
+    <div class="blocks-list">
         <div class="card">
             <div class="box">
                 <img src="assets/IMG_70f8132e-6398-4635-974c-acbc3b383c2b.jpg" alt="ФОТО">
@@ -161,7 +242,7 @@
 
         <div class="card">
             <div class="box">
-                <img src="assets/IMG_20250608_170944.jpg" alt="ФОТО" width="100%">
+                <img src="assets/IMG_20250608_170944.jpg" alt="ФОТО">
             </div>
             <div class="content">
                 <h2>Досягнення</h2>
@@ -176,7 +257,7 @@
         </div>
     </div>
 
-    <div class="footer">2026 &copy; Кириченко Артем</div>
+    <div class="footer">2026 &copy; Artem Kyrychenko</div>
 
 </body>
 </html>
